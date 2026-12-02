@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Navarre only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-01 06:35 UTC, BOE consolidated legislation, autonomous communities (open data): 30 addresses read; 1 added, 2 changed, 0 removed; changes found; 8 not published, 0 of them with no reason.
+**Last check:** 2026-12-02 06:31 UTC, BOE consolidated legislation, autonomous communities (open data): 29 addresses read; 0 added, 1 changed, 0 removed; changes found; 8 not published, 0 of them with no reason. Flags: `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-01 06:35 UTC | changes found | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2026-12-02 06:31 UTC | changes found | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-02 06:30](checks/2026-12.md#es-boe-autonomico-20261202t063018z) | boe-autonomico | 29 | 0 | 1 | 0 | 8 (0) | changes found `audit-disagrees` | — |
 | [2026-12-01 06:34](checks/2026-12.md#es-boe-autonomico-20261201t063410z) | boe-autonomico | 30 | 1 | 2 | 0 | 8 (0) | changes found | — |
 | [2026-11-30 06:27](checks/2026-11.md#es-boe-autonomico-20261130t062719z) | boe-autonomico | 26 | 0 | 0 | 0 | 8 (0) | no change `audit-disagrees` | — |
 | [2026-11-29 06:27](checks/2026-11.md#es-boe-autonomico-20261129t062707z) | boe-autonomico | 29 | 0 | 2 | 0 | 8 (0) | changes found `audit-disagrees` | — |
