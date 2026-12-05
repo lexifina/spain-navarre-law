@@ -6,18 +6,19 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Comunidad Foral de Navarra: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-04 06:32 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 31 direcciones leídas; 0 añadidas, 3 modificadas, 0 retiradas; cambios encontrados; 9 sin publicar, 0 de ellas sin motivo. Avisos: `audit-disagrees`.
+**Última comprobación:** 2026-12-05 06:32 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 34 direcciones leídas; 0 añadidas, 5 modificadas, 2 retiradas; cambios encontrados; 9 sin publicar, 0 de ellas sin motivo. Avisos: `audit-disagrees`.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-04 06:32 UTC | cambios encontrados | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-05 06:32 UTC | cambios encontrados | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-05 06:31](checks/2026-12.md#es-boe-autonomico-20261205t063130z) | boe-autonomico | 34 | 0 | 5 | 2 | 9 (0) | cambios encontrados `audit-disagrees` | — |
 | [2026-12-04 06:31](checks/2026-12.md#es-boe-autonomico-20261204t063137z) | boe-autonomico | 31 | 0 | 3 | 0 | 9 (0) | cambios encontrados `audit-disagrees` | — |
 | [2026-12-03 06:31](checks/2026-12.md#es-boe-autonomico-20261203t063123z) | boe-autonomico | 27 | 0 | 0 | 0 | 8 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-02 06:30](checks/2026-12.md#es-boe-autonomico-20261202t063018z) | boe-autonomico | 29 | 0 | 1 | 0 | 8 (0) | cambios encontrados `audit-disagrees` | — |
