@@ -5062,6 +5062,12 @@
      "units": 51,
      "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2011-7411",
      "sha256": "dbd1e461fb330946ee207af9bde75c7607128095bd73f9583a555ee754c1cf4d"
+    },
+    {
+     "from": "2026-12-09",
+     "units": 0,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2011-7411",
+     "sha256": "6f9d69a463a4415ff0a4505a793458290bad771baec86681d8c0daa4b8559941"
     }
    ]
   },
@@ -8476,6 +8482,20 @@
      "units": 0,
      "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2022-10517",
      "sha256": "c28349d12d17319ff0918b3699707a0dc8d1c535b32d5fa35c9b5c6f909c24b3"
+    }
+   ]
+  },
+  {
+   "slug": "ley-foral-2026-016",
+   "short": "Ley Foral 16/2026, de 5 de noviembre",
+   "title": "Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-25031",
+   "versions": [
+    {
+     "from": "2026-12-09",
+     "units": 97,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-25031",
+     "sha256": "dda0ac4e912dfd7c150795df8ea57884124d17d2dbf9fd65c6348254d73f3972"
     }
    ]
   }
