@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T06:27:40Z",
+ "generated": "2026-12-20T06:21:26Z",
  "latest": {
   "boe-autonomico|spain/navarre/acts": {
    "attempt": 1,
@@ -26,14 +26,14 @@
     "repo": 232,
     "source_in_scope": 239
    },
-   "check_id": "es-boe-autonomico-20261219T062501Z",
+   "check_id": "es-boe-autonomico-20261220T061902Z",
    "commits": null,
    "corpus": "spain/navarre/acts",
    "error": null,
-   "finished": "2026-12-19T06:25:42Z",
+   "finished": "2026-12-20T06:19:42Z",
    "flags": [],
    "gap": 9,
-   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261219T051955Z); this repository's data run to 2026-10-30; 6 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261220T051515Z); this repository's data run to 2026-10-30; 6 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -48,9 +48,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-18T11:36:59Z",
+   "snapshot": "2026-12-19T06:15:27Z",
    "source": "boe-autonomico",
-   "started": "2026-12-19T06:25:01Z",
+   "started": "2026-12-20T06:19:02Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
