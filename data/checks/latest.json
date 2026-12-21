@@ -1,15 +1,17 @@
 {
- "generated": "2026-12-20T06:21:26Z",
+ "generated": "2026-12-21T06:23:20Z",
  "latest": {
   "boe-autonomico|spain/navarre/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [],
-    "match_neither": 0,
-    "match_new": 7,
+    "examples": [
+     "BON-n-1993-90004: 3 of 187 blocks of the page not found here; 1655 of 142894 letters here not on the page as such"
+    ],
+    "match_neither": 1,
+    "match_new": 5,
     "match_old": 0,
     "method": "the BOE's consolidated-text page (www.boe.es/buscar/act.php?id=<id>, HTML, the text as the BOE publishes it for readers) read for norms published or read this check, and compared with the files at the tip, letters and digits: every block of the page found in the files, and at most 3% of the files' letters not on the page as such (heading blocks the XML keeps and the page no longer shows)",
-    "sampled": 7,
+    "sampled": 6,
     "unread": 0
    },
    "census": {
@@ -26,21 +28,26 @@
     "repo": 232,
     "source_in_scope": 239
    },
-   "check_id": "es-boe-autonomico-20261220T061902Z",
+   "check_id": "es-boe-autonomico-20261221T062049Z",
    "commits": null,
    "corpus": "spain/navarre/acts",
    "error": null,
-   "finished": "2026-12-20T06:19:42Z",
-   "flags": [],
+   "finished": "2026-12-21T06:21:27Z",
+   "flags": [
+    {
+     "detail": "1 of 6 read again by a second route disagree",
+     "flag": "audit-disagrees"
+    }
+   ],
    "gap": 9,
-   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:15 UTC for the 20 Spanish corpora (check es-boe-estatal-20261220T051515Z); this repository's data run to 2026-10-30; 6 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:18 UTC for the 20 Spanish corpora (check es-boe-estatal-20261221T051831Z); this repository's data run to 2026-10-30; 6 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 26,
+   "requests": 25,
    "runner": "lawwatch spain (e9c9e7e229)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -48,9 +55,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-19T06:15:27Z",
+   "snapshot": "2026-12-19T23:10:02Z",
    "source": "boe-autonomico",
-   "started": "2026-12-20T06:19:02Z",
+   "started": "2026-12-21T06:20:49Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
