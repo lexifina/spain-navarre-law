@@ -6,18 +6,19 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Comunidad Foral de Navarra: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-22 06:22 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 26 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 9 sin publicar, 0 de ellas sin motivo. Avisos: `audit-disagrees`.
+**Última comprobación:** 2026-12-23 06:23 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 26 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 9 sin publicar, 0 de ellas sin motivo.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-22 06:22 UTC | sin cambios | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-23 06:23 UTC | sin cambios | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-23 06:22](checks/2026-12.md#es-boe-autonomico-20261223t062245z) | boe-autonomico | 26 | 0 | 0 | 0 | 9 (0) | sin cambios | — |
 | [2026-12-22 06:22](checks/2026-12.md#es-boe-autonomico-20261222t062205z) | boe-autonomico | 26 | 0 | 0 | 0 | 9 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-21 06:20](checks/2026-12.md#es-boe-autonomico-20261221t062049z) | boe-autonomico | 25 | 0 | 0 | 0 | 9 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-20 06:19](checks/2026-12.md#es-boe-autonomico-20261220t061902z) | boe-autonomico | 26 | 0 | 0 | 0 | 9 (0) | sin cambios | — |
@@ -49,7 +50,6 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 | [2026-11-25 06:27](checks/2026-11.md#es-boe-autonomico-20261125t062730z) | boe-autonomico | 28 | 0 | 1 | 0 | 7 (0) | cambios encontrados `audit-disagrees` | — |
 | [2026-11-24 07:27](checks/2026-11.md#es-boe-autonomico-20261124t072747z) | boe-autonomico | 26 | 0 | 0 | 0 | 7 (0) | sin cambios | — |
 | [2026-11-23 14:03](checks/2026-11.md#es-boe-autonomico-20261123t140316z) | boe-autonomico | 30 | 0 | 3 | 0 | 7 (0) | cambios encontrados `audit-disagrees` | — |
-| [2026-11-23 01:08](checks/2026-11.md#es-boe-autonomico-20261123t010830z) | boe-autonomico | 10 | 0 | 0 | 0 | 10 (1) | cambios encontrados, con aviso `publish-lag` `unexplained-gap` | — |
 
 ## Compruébelo usted mismo
 
